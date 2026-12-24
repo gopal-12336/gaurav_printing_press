@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gaurav Printing Press | Editorial Design & Print Studio</title>
-  <!-- Editorial Fonts: Playfair Display (Magazine Serif) + Plus Jakarta Sans (Clean Modern) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,13 +14,13 @@
   <!-- Top Editorial Masthead -->
   <header class="masthead">
     <div class="masthead-inner">
-      <div class="brand-left">
+      <a href="https://maps.google.com/?q=Old+Panna+Naka+Dera+Pahari+Rd+behind+Modi+Sweets+Chhatarpur+471001" target="_blank" class="brand-left-link" title="Open Shop Location in Google Maps">
         <img src="gaurav_printing_press_logo.jpeg" alt="Gaurav Printing Press Logo" class="nav-logo" />
         <div class="brand-text">
-          <span class="issue-tag">EST. CHHATARPUR • VOL. 2026</span>
-          <h2 class="nav-title">Gaurav Printing Press</h2>
+          <span class="issue-tag">EST. CHHATARPUR • TAP FOR MAP 📍</span>
+          <h2 class="nav-title magic-text">Gaurav Printing Press</h2>
         </div>
-      </div>
+      </a>
       <div class="nav-actions">
         <button id="langToggle" class="btn-outline" type="button">हिंदी</button>
         <a href="https://wa.me/919131058233?text=Hello%20Gaurav%20Printing%20Press,%20I%20want%20to%20inquire%20about%20printing%20services." target="_blank" class="btn-primary">WhatsApp</a>
@@ -30,54 +29,23 @@
   </header>
 
   <main class="container">
+    <!-- Single Column Stacked Cards (Desktop + Mobile) -->
+    <div class="stacked-grid">
 
-    <!-- Bento Grid Layout -->
-    <div class="bento-grid">
-
-      <!-- Card 1: Shop Photo + Magic Title & Live Bird -->
-      <section class="bento-card hero-card span-2">
-        <div class="shop-image-wrap">
-          <img src="gaurav_printing_press_shop.jpeg" alt="Gaurav Printing Press Shop" class="shop-img" />
-          <div class="shop-badge" data-en="All Type of Printing Solution" data-hi="सभी प्रकार के प्रिंटिंग सॉल्यूशन">All Type of Printing Solution</div>
-        </div>
-
-        <div class="hero-caption">
-          <p class="tagline" data-en="“You think, we will Design it”" data-hi="“आप सोचिए, हम उसे डिज़ाइन करेंगे”">“You think, we will Design it”</p>
-
-          <!-- Magic Shop Name + Live Animated Bird -->
-          <div class="magic-title-row">
-            <h1 class="magic-shop-name">Gaurav Printing Press</h1>
-            <!-- Live Flying Bird Emblem -->
-            <span class="live-bird-wrap" title="Live Brand Emblem" aria-hidden="true">
-              <svg class="live-bird" viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <g class="bird-body">
-                  <!-- Back Wing -->
-                  <path class="wing-back" d="M28 24 C20 8, 8 4, 4 10 C12 14, 18 19, 24 26 Z" fill="#0ea5e9"/>
-                  <!-- Body & Tail -->
-                  <path d="M12 31 C20 27, 34 23, 46 21 C51 20, 56 22, 60 20 C56 25, 51 26, 48 26 C40 31, 25 36, 12 31 Z" fill="#0f172a"/>
-                  <!-- Beak -->
-                  <path d="M56 21 L63 19 L58 24 Z" fill="#d97706"/>
-                  <!-- Front Wing (Flapping) -->
-                  <path class="wing-front" d="M24 25 C22 10, 34 2, 42 5 C36 12, 34 18, 32 25 Z" fill="#0284c7"/>
-                  <!-- Eye -->
-                  <circle cx="52" cy="22" r="1.4" fill="#ffffff"/>
-                </g>
-              </svg>
-            </span>
-          </div>
-
-          <p class="hero-sub" data-en="Chhatarpur’s trusted graphic design & full-service printing studio serving Khajuraho, Panna & Mahoba." data-hi="छतरपुर का भरोसेमंद ग्राफिक डिज़ाइन और फुल-सर्विस प्रिंटिंग स्टूडियो — खजुराहो, पन्ना और महोबा में सेवाएँ।">
-            Chhatarpur’s trusted graphic design & full-service printing studio serving Khajuraho, Panna & Mahoba.
-          </p>
-
-          <div class="hero-cta-row">
-            <a href="tel:+919131058233" class="btn-dark">Call: +91 91310 58233</a>
-            <a href="https://wa.me/919131058233?text=Hello%20Gaurav%20Printing%20Press,%20mujhe%20printing%20ka%20rate%20puchhna%20hai." target="_blank" class="btn-accent">Order on WhatsApp</a>
-          </div>
+      <!-- Card 1: Intro & CTA -->
+      <section class="bento-card intro-card">
+        <p class="tagline" data-en="“You think, we will Design it”" data-hi="“आप सोचिए, हम उसे डिज़ाइन करेंगे”">“You think, we will Design it”</p>
+        <h1 class="hero-heading" data-en="All Type of Printing Solution" data-hi="सभी प्रकार के प्रिंटिंग सॉल्यूशन">All Type of Printing Solution</h1>
+        <p class="hero-sub" data-en="Chhatarpur’s trusted graphic design & full-service printing studio serving Khajuraho, Panna & Mahoba." data-hi="छतरपुर का भरोसेमंद ग्राफिक डिज़ाइन और फुल-सर्विस प्रिंटिंग स्टूडियो — खजुराहो, पन्ना और महोबा में सेवाएँ।">
+          Chhatarpur’s trusted graphic design & full-service printing studio serving Khajuraho, Panna & Mahoba.
+        </p>
+        <div class="hero-cta-row">
+          <a href="tel:+919131058233" class="btn-dark">Call: +91 91310 58233</a>
+          <a href="https://wa.me/919131058233?text=Hello%20Gaurav%20Printing%20Press,%20mujhe%20printing%20ka%20rate%20puchhna%20hai." target="_blank" class="btn-accent">Order on WhatsApp</a>
         </div>
       </section>
 
-      <!-- Card 2: About Editorial Box -->
+      <!-- Card 2: About Us -->
       <section class="bento-card about-card">
         <span class="kicker">01 / ABOUT US</span>
         <h3 class="card-heading" data-en="Crafted with Neat Finishing & Fast Turnaround" data-hi="साफ-सुथरी फिनिशिंग और तेज़ डिलीवरी">Crafted with Neat Finishing & Fast Turnaround</h3>
@@ -92,9 +60,46 @@
         </div>
       </section>
 
-      <!-- Card 3: Quick Hours & Contact Highlights -->
+      <!-- Card 3: Services (Namdev E-Seva Category Style + Oscillating Red Arrow) -->
+      <section class="bento-card services-section">
+        <span class="kicker">02 / OUR SERVICES</span>
+        <h3 class="card-heading" data-en="Category-Wise Printing Solutions" data-hi="कैटेगरी के अनुसार प्रिंटिंग सेवाएँ">Category-Wise Printing Solutions</h3>
+
+        <!-- Category 1 -->
+        <div class="service-category">
+          <h4 class="cat-title" data-en="Commercial & Shop Branding" data-hi="कमर्शियल और शॉप ब्रांडिंग">Commercial & Shop Branding</h4>
+          <ul class="arrow-list">
+            <li><span data-en="Flex Banners & Hoardings" data-hi="फ्लेक्स बैनर और होर्डिंग">Flex Banners & Hoardings</span><span class="red-arrow">←</span></li>
+            <li><span data-en="Illuminated Glow-Sign Boards" data-hi="ग्लो-साइन बोर्ड">Illuminated Glow-Sign Boards</span><span class="red-arrow">←</span></li>
+            <li><span data-en="Vinyl Prints" data-hi="विनाइल प्रिंट">Vinyl Prints</span><span class="red-arrow">←</span></li>
+            <li><span data-en="One-Way Vision Prints" data-hi="वन-वे विज़न प्रिंट">One-Way Vision Prints</span><span class="red-arrow">←</span></li>
+          </ul>
+        </div>
+
+        <!-- Category 2 -->
+        <div class="service-category">
+          <h4 class="cat-title" data-en="Personal & Event Printing" data-hi="पर्सनल और इवेंट प्रिंटिंग">Personal & Event Printing</h4>
+          <ul class="arrow-list">
+            <li><span data-en="Custom Wedding Invitation Cards" data-hi="कस्टम शादी कार्ड">Custom Wedding Invitation Cards</span><span class="red-arrow">←</span></li>
+            <li><span data-en="Photo Frames" data-hi="फोटो फ्रेम">Photo Frames</span><span class="red-arrow">←</span></li>
+            <li><span data-en="Personalized Gifts" data-hi="पर्सनलाइज्ड गिफ्ट्स">Personalized Gifts</span><span class="red-arrow">←</span></li>
+          </ul>
+        </div>
+
+        <!-- Category 3 -->
+        <div class="service-category">
+          <h4 class="cat-title" data-en="Corporate & Office Essentials" data-hi="कॉर्पोरेट और ऑफिस ज़रूरतें">Corporate & Office Essentials</h4>
+          <ul class="arrow-list">
+            <li><span data-en="Visiting Cards" data-hi="विजिटिंग कार्ड">Visiting Cards</span><span class="red-arrow">←</span></li>
+            <li><span data-en="ID Cards" data-hi="आईडी कार्ड">ID Cards</span><span class="red-arrow">←</span></li>
+            <li><span data-en="Promotional Materials" data-hi="प्रमोशनल मटेरियल">Promotional Materials</span><span class="red-arrow">←</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Card 4: Studio Hours & Contact Numbers -->
       <section class="bento-card info-dark-card">
-        <span class="kicker light">02 / STUDIO HOURS</span>
+        <span class="kicker light">03 / STUDIO HOURS & PHONES</span>
         <h3 class="card-heading light">Mon – Sun</h3>
         <p class="time-big">11:00 AM – 9:30 PM</p>
         <div class="divider-light"></div>
@@ -103,63 +108,56 @@
         <p class="contact-mini"><strong>Abhishek:</strong> <a href="tel:+917389414593">738 941 4593</a></p>
       </section>
 
-      <!-- Card 4: Service - Commercial & Shop Branding -->
-      <section class="bento-card service-card">
-        <span class="kicker">03 / SERVICE</span>
-        <h3 class="card-heading" data-en="Commercial & Shop Branding" data-hi="कमर्शियल और शॉप ब्रांडिंग">Commercial & Shop Branding</h3>
-        <ul class="editorial-list">
-          <li>Flex Banners & Hoardings</li>
-          <li>Illuminated Glow-Sign Boards</li>
-          <li>Vinyl Prints</li>
-          <li>One-Way Vision Prints</li>
-        </ul>
-      </section>
+      <!-- Card 5: Address, Email & Instagram with Logos -->
+      <section class="bento-card contact-wide-card">
+        <span class="kicker">04 / VISIT & CONNECT ONLINE</span>
+        <h3 class="card-heading">Address & Social Links</h3>
+        <p class="card-text address-text">
+          Old Panna Naka, Dera Pahari Rd, behind Modi Sweets, near Jain Bhawan, Radio Colony, Chhatarpur, Madhya Pradesh 471001
+        </p>
+        <a href="https://maps.google.com/?q=Old+Panna+Naka+Dera+Pahari+Rd+behind+Modi+Sweets+Chhatarpur+471001" target="_blank" class="text-link">Open in Google Maps →</a>
 
-      <!-- Card 5: Service - Personal & Event Printing -->
-      <section class="bento-card service-card">
-        <span class="kicker">04 / SERVICE</span>
-        <h3 class="card-heading" data-en="Personal & Event Printing" data-hi="पर्सनल और इवेंट प्रिंटिंग">Personal & Event Printing</h3>
-        <ul class="editorial-list">
-          <li>Custom Wedding Invitation Cards</li>
-          <li>Photo Frames</li>
-          <li>Personalized Gifts</li>
-        </ul>
-      </section>
+        <div class="social-links-wrap">
+          <!-- Email -->
+          <a href="mailto:gauravgraphixography@gmail.com" class="social-item">
+            <span class="icon-badge email-bg" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+            </span>
+            <span>gauravgraphixography@gmail.com</span>
+          </a>
 
-      <!-- Card 6: Service - Corporate & Office Essentials -->
-      <section class="bento-card service-card">
-        <span class="kicker">05 / SERVICE</span>
-        <h3 class="card-heading" data-en="Corporate & Office Essentials" data-hi="कॉर्पोरेट और ऑफिस ज़रूरतें">Corporate & Office Essentials</h3>
-        <ul class="editorial-list">
-          <li>Visiting Cards</li>
-          <li>ID Cards</li>
-          <li>Promotional Materials</li>
-        </ul>
-      </section>
+          <!-- Instagram Press -->
+          <a href="https://instagram.com/gaurav_printing_press" target="_blank" class="social-item">
+            <span class="icon-badge insta-bg" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </span>
+            <span>@gaurav_printing_press</span>
+          </a>
 
-      <!-- Card 7: Address & Digital Links -->
-      <section class="bento-card contact-wide-card span-2">
-        <div class="contact-grid">
-          <div>
-            <span class="kicker">06 / VISIT THE STUDIO</span>
-            <h3 class="card-heading">Address & Directions</h3>
-            <p class="card-text">
-              Old Panna Naka, Dera Pahari Rd, behind Modi Sweets, near Jain Bhawan, Radio Colony, Chhatarpur, Madhya Pradesh 471001
-            </p>
-            <a href="https://maps.google.com/?q=Old+Panna+Naka+Dera+Pahari+Rd+behind+Modi+Sweets+Chhatarpur+471001" target="_blank" class="text-link">Open in Google Maps →</a>
-          </div>
-          <div class="social-box">
-            <span class="kicker">07 / CONNECT ONLINE</span>
-            <p class="link-item"><strong>Email:</strong> <a href="mailto:gauravgraphixography@gmail.com">gauravgraphixography@gmail.com</a></p>
-            <p class="link-item"><strong>Instagram (Press):</strong> <a href="https://instagram.com/gaurav_printing_press" target="_blank">@gaurav_printing_press</a></p>
-            <p class="link-item"><strong>Instagram (Design):</strong> <a href="https://instagram.com/gaurav_graphixography" target="_blank">@gaurav_graphixography</a></p>
-          </div>
+          <!-- Instagram Design -->
+          <a href="https://instagram.com/gaurav_graphixography" target="_blank" class="social-item">
+            <span class="icon-badge insta-bg" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </span>
+            <span>@gaurav_graphixography</span>
+          </a>
         </div>
       </section>
 
-      <!-- Card 8: Quick Quote Form (Redirects to WhatsApp) -->
+      <!-- Card 6: Quick Quote Form -->
       <section class="bento-card quote-card">
-        <span class="kicker">08 / QUICK QUOTE</span>
+        <span class="kicker">05 / QUICK QUOTE</span>
         <h3 class="card-heading" data-en="Start a Print Order" data-hi="तुरंत ऑर्डर या रेट पूछें">Start a Print Order</h3>
         <form id="quoteForm" class="quote-form">
           <input type="text" id="custName" placeholder="Your Name / Shop Name" required />
@@ -174,12 +172,36 @@
         </form>
       </section>
 
+      <!-- Card 7: Full Shop Image at the Bottom + Magic Shop Name & Live Bird -->
+      <section class="bento-card bottom-shop-card">
+        <div class="shop-image-full-wrap">
+          <img src="gaurav_printing_press_shop.jpeg" alt="Gaurav Printing Press Shop" class="shop-img-full" />
+        </div>
+        <div class="shop-footer-caption">
+          <div class="magic-title-row">
+            <h2 class="magic-shop-name">Gaurav Printing Press</h2>
+            <span class="live-bird-wrap" title="Live Brand Emblem" aria-hidden="true">
+              <svg class="live-bird" viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g class="bird-body">
+                  <path class="wing-back" d="M28 24 C20 8, 8 4, 4 10 C12 14, 18 19, 24 26 Z" fill="#0ea5e9"/>
+                  <path d="M12 31 C20 27, 34 23, 46 21 C51 20, 56 22, 60 20 C56 25, 51 26, 48 26 C40 31, 25 36, 12 31 Z" fill="#0f172a"/>
+                  <path d="M56 21 L63 19 L58 24 Z" fill="#d97706"/>
+                  <path class="wing-front" d="M24 25 C22 10, 34 2, 42 5 C36 12, 34 18, 32 25 Z" fill="#0284c7"/>
+                  <circle cx="52" cy="22" r="1.4" fill="#ffffff"/>
+                </g>
+              </svg>
+            </span>
+          </div>
+          <p class="shop-sub-note">Old Panna Naka, Behind Modi Sweets, Chhatarpur (M.P.)</p>
+        </div>
+      </section>
+
     </div>
   </main>
 
   <footer class="footer">
     <p>© 2026 Gaurav Printing Press, Chhatarpur. All Rights Reserved.</p>
-    <p class="credit">Demo website crafted with Editorial Bento Grid UI • Powered by GMD Technologies</p>
+    <p class="credit">Powered by GMD Technologies</p>
   </footer>
 
   <script src="script.js"></script>
