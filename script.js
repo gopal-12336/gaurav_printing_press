@@ -20,6 +20,5 @@ quoteForm.addEventListener("submit", (e) => {
   const service = document.getElementById("serviceType").value;
 
   const message = `Hello Gaurav Printing Press,%0AMera naam: ${encodeURIComponent(name)}%0AService: ${encodeURIComponent(service)}%0AKripya rate aur details share karein.`;
-  const whatsappUrl = `https://wa.me/919131058233?text=${message}`;
-  window.open(whatsappUrl, "_blank");
+  window.open(`https://wa.me/919131058233?text=${message}`, "_blank");
 });
